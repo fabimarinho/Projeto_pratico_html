@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <title>Document</title>
+  </head>
+  <body>
+    <h2>Eventos em elementos HTML</h2>
+
+    <!-- Resolução Exercício 1 -->
+    <p
+      onmouseover="this.style.color = 'red'"
+      onmouseout="this.style.color = 'black'"
+    >
+      Passe o mouse aqui para mudar a cor do texto.
+    </p>
+
+    <!-- Resolução Exercício 2 -->
+    <button onclick="alert('Botão clicado!')">Clique aqui</button>
+
+    <!-- Resolução Exercício 3 -->
+    <input
+      type="text"
+      placeholder="Digite aqui"
+      onfocus="this.value = 'Campo em foco'"
+      onblur="this.value = ''"
+    />
+
+    <!-- Resolução Exercício 4 -->
+    <img
+      src="imagens/imagem1.png"
+      alt="Imagem misteriosa"
+      onmouseover="this.src = 'imagens/imagem2.png'"
+      onmouseout="this.src = 'imagens/imagem1.png'"
+    />
+  </body>
+</html>
